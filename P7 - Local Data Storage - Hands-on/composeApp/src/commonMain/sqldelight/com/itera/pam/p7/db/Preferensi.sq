@@ -1,10 +1,12 @@
 CREATE TABLE Preferensi (
-    key TEXT NOT NULL PRIMARY KEY,
+    prefKey TEXT NOT NULL PRIMARY KEY,
     prefValue TEXT NOT NULL
 );
 
 selectByKey:
-SELECT prefValue FROM Preferensi WHERE key = ?;
+SELECT * FROM Preferensi
+WHERE prefKey = ?;
 
 upsert:
-INSERT OR REPLACE INTO Preferensi(key, prefValue) VALUES (?, ?);
+INSERT OR REPLACE INTO Preferensi
+VALUES (?, ?);
