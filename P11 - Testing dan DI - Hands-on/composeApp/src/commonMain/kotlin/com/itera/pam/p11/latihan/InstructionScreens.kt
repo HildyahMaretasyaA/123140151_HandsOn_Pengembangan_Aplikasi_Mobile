@@ -1,40 +1,104 @@
 package com.itera.pam.p11.latihan
 
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 
-// Hands-on Pertemuan 11 berbeda dari pertemuan lain: latihan sungguhannya
-// berupa FILE TEST di commonTest/ (topiknya adalah unit testing), bukan
-// layar UI. Layar-layar di bawah ini murni instruksional — mengarahkan kamu
-// ke file test yang harus dilengkapi.
 
 @Composable
 fun Handson1Screen() {
-    Column(modifier = Modifier.padding(16.dp)) {
-        Text("Hands-on 1: Unit Test Dasar — Counter")
-        Text("Buka: composeApp/src/commonTest/kotlin/.../p11/latihan/CounterTest.kt")
-        Text("Lengkapi 3 TODO mengikuti pola Arrange-Act-Assert, lalu jalankan test-nya lewat IDE (klik ▶️ di sebelah class/fun test) atau `./gradlew :composeApp:desktopTest`.")
+    Column(
+        modifier = Modifier.padding(16.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        Text(
+            text = "Hands-on 1: Unit Test Dasar — Counter",
+            style = MaterialTheme.typography.titleMedium
+        )
+
+        Text(
+            text = "Latihan ini mempelajari pengujian fungsi dasar " +
+                    "yang dapat diterapkan pada fitur perhitungan " +
+                    "keuangan mahasiswa, seperti pemasukan, " +
+                    "pengeluaran, dan saldo."
+        )
+
+        Text(
+            text = "Buka: composeApp/src/commonTest/kotlin/.../" +
+                    "p11/latihan/CounterTest.kt"
+        )
+
+        Text(
+            text = "Lengkapi 3 TODO menggunakan pola Arrange, Act, " +
+                    "Assert. Jalankan pengujian melalui IDE atau " +
+                    "./gradlew :composeApp:desktopTest."
+        )
     }
 }
 
 @Composable
 fun Handson2Screen() {
-    Column(modifier = Modifier.padding(16.dp)) {
-        Text("Hands-on 2: Test Double — Fake ClockProvider")
-        Text("Buka: composeApp/src/commonTest/kotlin/.../p11/latihan/SessionLoggerTest.kt")
-        Text("Lengkapi class FakeClockProvider (delegasikan ke TestTimeSource) dan test-nya, lalu jalankan.")
+    Column(
+        modifier = Modifier.padding(16.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        Text(
+            text = "Hands-on 2: Test Double — Fake ClockProvider",
+            style = MaterialTheme.typography.titleMedium
+        )
+
+        Text(
+            text = "Latihan ini mempelajari penggunaan objek palsu " +
+                    "untuk mengontrol waktu dalam pengujian. " +
+                    "Konsep ini dapat diterapkan untuk menguji " +
+                    "tanggal dan waktu pencatatan transaksi keuangan."
+        )
+
+        Text(
+            text = "Buka: composeApp/src/commonTest/kotlin/.../" +
+                    "p11/latihan/SessionLoggerTest.kt"
+        )
+
+        Text(
+            text = "Lengkapi class FakeClockProvider dengan " +
+                    "mendelegasikan waktu ke TestTimeSource. " +
+                    "Lengkapi seluruh test, kemudian jalankan."
+        )
     }
 }
 
 @Composable
 fun Handson3Screen() {
-    Column(modifier = Modifier.padding(16.dp)) {
-        Text("Hands-on 3: Koin DI Module")
-        Text("Buka: composeApp/src/commonTest/kotlin/.../p11/latihan/KoinModuleTest.kt")
-        Text("Lengkapi property `by inject<T>()` dan startKoin(...) di setup(), lalu jalankan.")
+    Column(
+        modifier = Modifier.padding(16.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        Text(
+            text = "Hands-on 3: Dependency Injection — Koin",
+            style = MaterialTheme.typography.titleMedium
+        )
+
+        Text(
+            text = "Latihan ini mempelajari pengelolaan dependensi " +
+                    "menggunakan Koin. Konsep ini digunakan dalam " +
+                    "aplikasi pencatatan keuangan mahasiswa untuk " +
+                    "menghubungkan Repository dan ViewModel."
+        )
+
+        Text(
+            text = "Buka: composeApp/src/commonTest/kotlin/.../" +
+                    "p11/latihan/KoinModuleTest.kt"
+        )
+
+        Text(
+            text = "Lengkapi property menggunakan by inject<T>() " +
+                    "dan konfigurasi startKoin(...) pada setup(). " +
+                    "Jangan lupa memanggil stopKoin() setelah test selesai."
+        )
     }
 }
