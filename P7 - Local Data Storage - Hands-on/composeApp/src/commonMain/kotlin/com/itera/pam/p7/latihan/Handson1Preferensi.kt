@@ -1,4 +1,3 @@
-
 package com.itera.pam.p7.latihan
 
 import androidx.compose.foundation.layout.Column
@@ -14,7 +13,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 
 import com.itera.pam.p7.db.AppDatabase
-
 
 private const val KEY_JUMLAH_DIBUKA = "jumlah_dibuka"
 
